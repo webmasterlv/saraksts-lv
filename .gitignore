@@ -7,6 +7,9 @@
 /build_state/
 ur_data.db
 *.db
+/sitemap/
+/log/
+/registrs/ai_cache
 
 # --- Būves ģenerētie SQLite (rodas swap posmā, apkalpo lapas) ---
 /registrs/assets/search/companies.sqlite
